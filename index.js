@@ -81,6 +81,11 @@ app.get('/home', (req, res) => {
     res.render('home', { user: req.session.user });
 });
 
+app.get('/admintool', (req,res) => {
+    if (!req.session.user)
+})
+
+
 app.get('/logout', (req, res) => {
     req.session.destroy();
     res.redirect('/');
